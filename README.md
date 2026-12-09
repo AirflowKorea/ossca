@@ -20,7 +20,7 @@ xychart-beta
 
 > 🔵 **작성 PR** · 🟠 **리뷰 PR** (매주 월요일 시점의 누계, 마지막 점은 오늘 시점)
 
-_마지막 업데이트: 2026-12-08 07:00 UTC_
+_마지막 업데이트: 2026-12-09 05:21 UTC_
 
 ### Offline Team A
 
@@ -374,7 +374,7 @@ _없음_
 
 **작성한 PR**
 
-- [#75004 Align deferred sensor soft-fail handling with regular execution](https://github.com/apache/airflow/pull/75004) — 🟢 open (2026-10-18)
+- [#75004 Align deferred sensor soft-fail handling with regular execution](https://github.com/apache/airflow/pull/75004) — 🔴 closed (2026-10-18)
 - [#74073 Update docs and diagrams for the Airflow 3 Dag processor](https://github.com/apache/airflow/pull/74073) — 🟣 merged (2026-10-02)
 - [#74015 Use airflow.sdk imports in Airflow 3 upgrade guide example](https://github.com/apache/airflow/pull/74015) — 🟣 merged (2026-10-01)
 - [#67705 docs: add automated remediation guardrails to retry docs](https://github.com/apache/airflow/pull/67705) — 🟣 merged (2026-05-29)
